@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+darwin-*/
+win32-*/
+*.zip
+*.part
+size.png
+icon.icns
+.env*
